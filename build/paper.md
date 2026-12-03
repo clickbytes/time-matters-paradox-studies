@@ -19,6 +19,7 @@ Paweł Potępa
 | Id | Decision | Date |
 | --- | --- | --- |
 | [D-0001](../decisions/D-0001.md) | The project is kept as a research compendium of records, with one validator and generated views | 2026-12-03 |
+| [D-0002](../decisions/D-0002.md) | Use the MINOS 2012 timing result as the first model check | 2026-12-03 |
 
 ## 2. Claims and their evidence
 
@@ -35,3 +36,4 @@ The questions this work has not settled, each with what would close it and what 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
+| [Q-0003](../questions/Q-0003.md) | Do MINOS's published 2012 timing summaries reproduce its reported speed ratio? | open | data | Run the predeclared calculation in I-0002. Agreement means the central value and combined uncertainty round to the published `(1.0 +/- 1.1)e-6`; a discrepancy outside the stated rounding or a sign mismatch counts agains… |

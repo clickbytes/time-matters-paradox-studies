@@ -16,9 +16,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 ## What is happening now
 
 - No iteration has been closed yet.
+- Under way: [I-0002](iterations/I-0002.md) Reproduce the MINOS 2012 timing speed result from published summaries · running · on the branch `version/0.1`
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
-  - To be worked on the branch `version/0.1`
+  - To be worked on the branch `version/0.2`
 
 ## What has been overturned
 
@@ -32,6 +33,7 @@ No claim is recorded yet.
 
 | Needs | Open |
 | --- | --- |
+| data (the project can do these unaided) | Q-0003 Do MINOS's published 2012 timing summaries reproduce its reported speed ratio? |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
 ## Recent versions

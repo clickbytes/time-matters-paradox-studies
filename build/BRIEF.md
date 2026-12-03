@@ -9,9 +9,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 0: none |
-| Questions | 1 open or proposed, of 1 |
-| Decisions | 1 in force, 0 superseded |
-| Iterations | 0: none |
+| Questions | 2 open or proposed, of 2 |
+| Decisions | 2 in force, 0 superseded |
+| Iterations | 1: 1 running |
 | Sources | 12: 1 abstract, 11 extract |
 | Open tasks | 1, of which 1 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 1 neutral |
@@ -29,10 +29,11 @@ Nothing yet.
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
+| [Q-0003](../questions/Q-0003.md) | Do MINOS's published 2012 timing summaries reproduce its reported speed ratio? | open | data | Run the predeclared calculation in I-0002. Agreement means the central value and combined uncertainty round to the published `(1.0 +/- 1.1)e-6`; a discrepancy outside the stated rounding or a sign mismatch counts agains… |
 
 ## Iterations under way
 
-None.
+- [I-0002](../iterations/I-0002.md) · running · Reproduce the MINOS 2012 timing speed result from published summaries · on Q-0003
 
 ## What waits for a decision or for someone outside
 
