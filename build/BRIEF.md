@@ -8,12 +8,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 4: 3 assumed, 1 reproduced |
-| Questions | 2 open or proposed, of 3 |
+| Claims | 5: 3 assumed, 1 reproduced, 1 computed |
+| Questions | 2 open or proposed, of 4 |
 | Decisions | 2 in force, 0 superseded |
 | Iterations | 1: 1 closed |
-| Sources | 13: 1 abstract, 12 extract |
-| Open tasks | 2, of which 1 wait for a decision or for someone outside |
+| Sources | 15: 1 abstract, 14 extract |
+| Open tasks | 1, of which 1 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 2 neutral |
 
 ## What has been overturned
@@ -26,13 +26,14 @@ Nothing yet.
 - [C-0004](../claims/C-0004.md) · assumption, assumed · The mean LVD time-reference offset is stable between the 2011 and January–March 2012 muon samples at the precision needed for the contrast.
 - [C-0005](../claims/C-0005.md) · assumption, assumed · The mean muon flight time between the two detector timing points is comparable across the selected periods at the precision of the contrast.
 - [C-0006](../claims/C-0006.md) · assumption, assumed · The published oscillator correction removes the period-dependent OPERA clock drift to the precision needed for this contrast.
+- [C-0007](../claims/C-0007.md) · computation, computed · For 107 shared cosmic muons in 2011 and nine in January–March 2012, the pre-minus-post corrected mean changes by +100 ns. The +74.5 ns OPERA fibre prediction passes the fixed residual criterion and the zero prediction fails.
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
-| [Q-0004](../questions/Q-0004.md) | Does the 2011 OPERA reconnection predict the change in OPERA-LVD muon times? | proposed | data | Calculate both residuals, compare each with its preselected bound, and quantify sensitivity to LVD reference motion under the protocol. |
+| [Q-0005](../questions/Q-0005.md) | How tightly can an external reference bound the LVD clock change across the repair? | proposed | access | Compare dated calibrations against an independent clock spanning both periods, propagate the calibration uncertainties, and compare the resulting signed offset interval with the zero-model acceptance region. |
 
 ## Iterations under way
 

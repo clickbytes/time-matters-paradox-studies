@@ -18,6 +18,7 @@ One table row per calculation, with these columns: the claim, the script, its in
 | Claim | Script | Inputs | Command | What a run verifies |
 |---|---|---|---|---|
 | C-0003 | [`minos_tof_model_check.py`](minos_tof_model_check.py) | S-0004, arXiv:1507.04328v2, Sec. IV, lines 167–170; accessed 2026-12-03 | `python analysis/minos_tof_model_check.py` | Recomputes the fractional speed ratio from the published rounded timing values and scales the reported statistical/systematic timing uncertainty; model check only, no event-data reanalysis. |
+| C-0007 | [OPERA–LVD timing script](opera_lvd_timing.py) | S-0014 §6.1, S-0015 Table 2 and Fig. 16 | `python analysis/opera_lvd_timing.py --write` | Regenerates the [input and decision table](opera_lvd_table.md) and checks the timestamp sign. The [report](opera_lvd_report.md) gives the LVD sensitivity and scope. |
 
 
 ## Simulations

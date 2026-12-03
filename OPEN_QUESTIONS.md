@@ -10,12 +10,13 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by naming that decision in `answered_by`.
 
-## Q-0004 · Does the 2011 OPERA reconnection predict the change in OPERA-LVD muon times?
+## Q-0005 · How tightly can an external reference bound the LVD clock change across the repair?
 
-**Status:** proposed · **Needs:** data · [record](questions/Q-0004.md)
+**Status:** proposed · **Needs:** access · [record](questions/Q-0005.md)
 
-**What would close it.** Calculate both residuals, compare each with its preselected bound, and quantify sensitivity to LVD reference motion under the protocol.
+**What would close it.** Compare dated calibrations against an independent clock spanning both periods, propagate the calibration uncertainties, and compare the resulting signed offset interval with the zero-model acceptance region.
 
 ## Settled
 
 - [Q-0003](questions/Q-0003.md) · Do MINOS's published 2012 timing summaries reproduce its reported speed ratio? · answered by I-0002, C-0003
+- [Q-0004](questions/Q-0004.md) · Does the 2011 OPERA reconnection predict the change in OPERA-LVD muon times? · answered by C-0007

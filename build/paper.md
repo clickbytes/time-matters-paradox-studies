@@ -31,6 +31,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0004](../claims/C-0004.md) | Stability of the LVD timing reference across the selected periods | assumption | assumed | unknown | not compared |
 | [C-0005](../claims/C-0005.md) | Comparable mean flight paths of the selected muons | assumption | assumed | unknown | not compared |
 | [C-0006](../claims/C-0006.md) | Adequacy of the OPERA oscillator correction for the period contrast | assumption | assumed | unknown | not compared |
+| [C-0007](../claims/C-0007.md) | The fibre delay passes the selected muon timing check and zero fails | computation | computed | known | found in part |
 
 ## 3. What is open
 
@@ -39,4 +40,4 @@ The questions this work has not settled, each with what would close it and what 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
-| [Q-0004](../questions/Q-0004.md) | Does the 2011 OPERA reconnection predict the change in OPERA-LVD muon times? | proposed | data | Calculate both residuals, compare each with its preselected bound, and quantify sensitivity to LVD reference motion under the protocol. |
+| [Q-0005](../questions/Q-0005.md) | How tightly can an external reference bound the LVD clock change across the repair? | proposed | access | Compare dated calibrations against an independent clock spanning both periods, propagate the calibration uncertainties, and compare the resulting signed offset interval with the zero-model acceptance region. |
