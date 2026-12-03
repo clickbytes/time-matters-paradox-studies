@@ -8,12 +8,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 5: 3 assumed, 1 reproduced, 1 computed |
-| Questions | 2 open or proposed, of 4 |
+| Claims | 6: 3 assumed, 1 reproduced, 2 computed |
+| Questions | 1 open or proposed, of 4 |
 | Decisions | 2 in force, 0 superseded |
 | Iterations | 1: 1 closed |
 | Sources | 16: 1 abstract, 15 extract |
-| Open tasks | 2, of which 1 wait for a decision or for someone outside |
+| Open tasks | 1, of which 1 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 2 neutral |
 
 ## What has been overturned
@@ -27,13 +27,13 @@ Nothing yet.
 - [C-0005](../claims/C-0005.md) · assumption, assumed · The mean muon flight time between the two detector timing points is comparable across the selected periods at the precision of the contrast.
 - [C-0006](../claims/C-0006.md) · assumption, assumed · The published oscillator correction removes the period-dependent OPERA clock drift to the precision needed for this contrast.
 - [C-0007](../claims/C-0007.md) · computation, computed · For 107 shared cosmic muons in 2011 and nine in January–March 2012, the pre-minus-post corrected mean changes by +100 ns. The +74.5 ns OPERA fibre prediction passes the fixed residual criterion and the zero prediction fails.
+- [C-0008](../claims/C-0008.md) · computation, computed · The LVD neutrino time-of-flight residuals reported for the end of 2011 and May 2012 differ by +2.2 ns. Under the fixed three-times-sum rule, their comparison limit is 51.3 ns, so both a zero endpoint shift and +37 ns pass. These endpoint checks do not bound a…
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
-| [Q-0005](../questions/Q-0005.md) | How tightly can an external reference bound the LVD clock change across the repair? | proposed | access | Compare dated calibrations against an independent clock spanning both periods, propagate the calibration uncertainties, and compare the resulting signed offset interval with the zero-model acceptance region. |
 
 ## Iterations under way
 

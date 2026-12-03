@@ -10,7 +10,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 
 ## Work the project can do unaided
 
-- [T-0003](tasks/T-0003.md) · Compare the LVD standalone timing anchors against the 37 ns threshold · needs data · raised in 0.1.0
+Nothing.
 
 ## Work that needs someone or something outside
 
@@ -22,4 +22,4 @@ Nothing.
 
 ## Closed
 
-1 done.
+2 done.

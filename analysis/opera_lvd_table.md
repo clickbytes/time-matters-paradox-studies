@@ -22,3 +22,19 @@ Before minus after gives **H = +74.5 ns** for the fibre and **D = +100 ns** for 
 | CERN neutrino propagation only | 0 | +100 | 63 | Fail |
 
 Smallest LVD offset (2011 minus 2012) bringing zero inside its limit: **+37 ns**. The adjusted D is then **+63 ns**.
+
+## Independent LVD timing-reference checks
+
+| Published timing check | Residual (ns) | Statistical ± (ns) | Systematic ± (ns) | Events | Source |
+| --- | ---: | ---: | ---: | ---: | --- |
+| End of 2011 | 3.1 | 5.3 | 8.0 | 32 | [arXiv:1208.1392v2, p. 2](https://arxiv.org/pdf/1208.1392v2#page=2) |
+| May 10–24, 2012 | 0.9 | 0.6 | 3.2 | 48 | [arXiv:1208.1392v2, p. 4](https://arxiv.org/pdf/1208.1392v2#page=4) |
+
+End-of-2011 minus May-2012 residuals give **E = +2.2 ns**. The four quoted errors sum to 17.1 ns, giving the fixed three-times-sum limit of **51.3 ns**.
+
+| Persistent endpoint model | Predicted E (ns) | Residual (ns) | Limit (ns) | Decision |
+| --- | ---: | ---: | ---: | --- |
+| No endpoint shift | 0 | +2.2 | 51.3 | Pass |
+| +37 ns endpoint shift | 37 | -34.8 | 51.3 | Pass |
+
+The endpoint checks do not distinguish zero from +37 ns under this conservative rule. The end-of-2011 anchor is not the full 2011 muon mean, and the May 2012 anchor follows the January–March muon sample. They cannot exclude a temporary LVD shift confined to January–March.

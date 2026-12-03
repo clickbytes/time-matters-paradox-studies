@@ -29,7 +29,7 @@ Nothing has been refuted yet.
 
 ## What stands
 
-5 claims stand: 3 assumed, 1 reproduced, 1 computed.
+6 claims stand: 3 assumed, 1 reproduced, 2 computed.
 
 No claim is derived yet.
 
@@ -38,13 +38,12 @@ No claim is derived yet.
 - [C-0005](claims/C-0005.md) · assumption, assumed · The mean muon flight time between the two detector timing points is comparable across the selected periods at the precision of the contrast.
 - [C-0006](claims/C-0006.md) · assumption, assumed · The published oscillator correction removes the period-dependent OPERA clock drift to the precision needed for this contrast.
 - [C-0007](claims/C-0007.md) · computation, computed · For 107 shared cosmic muons in 2011 and nine in January–March 2012, the pre-minus-post corrected mean changes by +100 ns.
+- [C-0008](claims/C-0008.md) · computation, computed · The LVD neutrino time-of-flight residuals reported for the end of 2011 and May 2012 differ by +2.2 ns.
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | T-0003 Compare the LVD standalone timing anchors against the 37 ns threshold |
-| access | Q-0005 How tightly can an external reference bound the LVD clock change across the repair? |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
 ## Recent versions

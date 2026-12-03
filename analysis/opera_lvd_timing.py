@@ -11,6 +11,7 @@ TABLE = Path(__file__).with_name("opera_lvd_table.md")
 HARDWARE = "https://arxiv.org/pdf/1109.4897v4#page=19"
 MUONS = "https://arxiv.org/pdf/1206.2488v1#page=18"
 HISTOGRAMS = "https://arxiv.org/pdf/1206.2488v1#page=17"
+LVD_BEAM = "https://arxiv.org/pdf/1208.1392v2"
 
 
 @dataclass(frozen=True)
@@ -27,6 +28,15 @@ before = Measurement("2011 before reconnection", Decimal("41068.6"), Decimal("0.
 after = Measurement("2011 after reconnection", Decimal("40994.1"), Decimal("0.3"), Decimal("3.2"))
 muons_2011 = Measurement("B, Jan–Dec 2011", Decimal(667), Decimal(5), Decimal("55.04"), 107)
 muons_2012 = Measurement("A, Jan–Mar 2012", Decimal(567), Decimal(16), Decimal("48.39"), 9)
+
+# Independent LVD neutrino timing residuals relative to light flight time (ns).
+lvd_reference_2011 = Decimal("3.1")
+lvd_reference_2011_errors = (Decimal("5.3"), Decimal("8.0"))
+lvd_reference_2011_events = 32
+lvd_reference_2012 = Decimal("0.9")
+lvd_reference_2012_errors = (Decimal("0.6"), Decimal("3.2"))
+lvd_reference_2012_events = 48
+critical_lvd_shift = Decimal(37)
 
 
 def corrected_difference(lvd_time, corrected_opera_time):
@@ -86,6 +96,39 @@ def generate():
     offset = excess.copy_sign(observed)
     lines.extend(["", f"Smallest LVD offset (2011 minus 2012) bringing zero inside its limit: "
                   f"**{offset:+} ns**. The adjusted D is then **{observed - offset:+} ns**."])
+
+    endpoint_difference = lvd_reference_2011 - lvd_reference_2012
+    endpoint_error_sum = sum(lvd_reference_2011_errors + lvd_reference_2012_errors)
+    endpoint_limit = 3 * endpoint_error_sum
+    endpoint_rows = [
+        ("End of 2011", lvd_reference_2011, lvd_reference_2011_errors, lvd_reference_2011_events, 2),
+        ("May 10–24, 2012", lvd_reference_2012, lvd_reference_2012_errors, lvd_reference_2012_events, 4),
+    ]
+    lines.extend([
+        "", "## Independent LVD timing-reference checks", "",
+        "| Published timing check | Residual (ns) | Statistical ± (ns) | Systematic ± (ns) | Events | Source |",
+        "| --- | ---: | ---: | ---: | ---: | --- |",
+    ])
+    for label, residual, errors, events, page in endpoint_rows:
+        lines.append(f"| {label} | {residual} | {errors[0]} | {errors[1]} | {events} | "
+                     f"[arXiv:1208.1392v2, p. {page}]({LVD_BEAM}#page={page}) |")
+    zero_residual = endpoint_difference
+    shifted_residual = endpoint_difference - critical_lvd_shift
+    lines.extend([
+        "", f"End-of-2011 minus May-2012 residuals give **E = {endpoint_difference:+} ns**. "
+        f"The four quoted errors sum to {endpoint_error_sum} ns, giving the fixed three-times-sum limit "
+        f"of **{endpoint_limit} ns**.", "",
+        "| Persistent endpoint model | Predicted E (ns) | Residual (ns) | Limit (ns) | Decision |",
+        "| --- | ---: | ---: | ---: | --- |",
+        f"| No endpoint shift | 0 | {zero_residual:+} | {endpoint_limit} | "
+        f"{'Pass' if abs(zero_residual) <= endpoint_limit else 'Fail'} |",
+        f"| +37 ns endpoint shift | {critical_lvd_shift} | {shifted_residual:+} | {endpoint_limit} | "
+        f"{'Pass' if abs(shifted_residual) <= endpoint_limit else 'Fail'} |",
+        "",
+        "The endpoint checks do not distinguish zero from +37 ns under this conservative rule. "
+        "The end-of-2011 anchor is not the full 2011 muon mean, and the May 2012 anchor follows the "
+        "January–March muon sample. They cannot exclude a temporary LVD shift confined to January–March.",
+    ])
     return "\n".join(lines) + "\n"
 
 

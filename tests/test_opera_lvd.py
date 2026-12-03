@@ -20,3 +20,14 @@ class OperaLvdTiming(unittest.TestCase):
         self.assertIn(f"| CERN neutrino propagation only | 0 | "
                       f"{observed / 10:+g} | {muon_limit / 10:g} | Fail |", table)
         self.assertIn(f"**{(observed - muon_limit) / 10:+g} ns**", table)
+
+    def test_lvd_endpoint_reference_check(self):
+        # Independent arithmetic for the published end-2011 and May 2012 residuals.
+        endpoint = 31 - 9
+        error_sum = 53 + 80 + 6 + 32
+        limit = 3 * error_sum
+        self.assertIn(f"**E = {endpoint / 10:+g} ns**", timing.generate())
+        self.assertIn(f"**{limit / 10:g} ns**", timing.generate())
+        self.assertIn(f"| +37 ns endpoint shift | 37 | {(endpoint - 370) / 10:+g} | "
+                      f"{limit / 10:g} | Pass |", timing.generate())
+        self.assertIn("cannot exclude a temporary LVD shift confined to January–March", timing.generate())
