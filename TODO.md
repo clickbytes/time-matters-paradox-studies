@@ -6,13 +6,11 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 
 ## Needs a decision
 
-Nothing.
+- [T-0008](tasks/T-0008.md) · Decide whether to request the legacy LVD clock calibration · needs author · raised in 0.3.0
 
 ## Work the project can do unaided
 
-- [T-0004](tasks/T-0004.md) · Search public LVD clock calibration records · needs data · raised in 0.3.0
-- [T-0005](tasks/T-0005.md) · Assess period coverage and the signed LVD offset · needs data · raised in 0.3.0
-- [T-0006](tasks/T-0006.md) · Complete the abstract and local-delay hypothesis section · needs data · raised in 0.3.0
+- [T-0007](tasks/T-0007.md) · Reassess the LVD endpoint contrast using the note added in proof · needs data · raised in 0.3.0
 
 ## Work that needs someone or something outside
 
@@ -24,4 +22,4 @@ Nothing.
 
 ## Closed
 
-3 done.
+6 done.
