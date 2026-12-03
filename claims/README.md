@@ -10,3 +10,5 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0004](../claims/C-0004.md) | Stability of the LVD timing reference across the selected periods | assumption | assumed | unknown | not compared |
 | [C-0005](../claims/C-0005.md) | Comparable mean flight paths of the selected muons | assumption | assumed | unknown | not compared |
 | [C-0006](../claims/C-0006.md) | Adequacy of the OPERA oscillator correction for the period contrast | assumption | assumed | unknown | not compared |
+| [C-0007](../claims/C-0007.md) | The fibre delay passes the selected muon timing check and zero fails | computation | computed | known | found in part |
+| [C-0008](../claims/C-0008.md) | The LVD timing endpoints do not bound a January–March shift | computation | computed | known | not compared |

@@ -20,6 +20,7 @@ Paweł Potępa
 | --- | --- | --- |
 | [D-0001](../decisions/D-0001.md) | The project is kept as a research compendium of records, with one validator and generated views | 2026-12-03 |
 | [D-0002](../decisions/D-0002.md) | Use the MINOS 2012 timing result as the first model check | 2026-12-03 |
+| [D-0003](../decisions/D-0003.md) | Adopt the bounded OPERA local-delay hypothesis | 2026-12-03 |
 
 ## 2. Claims and their evidence
 
@@ -31,6 +32,8 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0004](../claims/C-0004.md) | Stability of the LVD timing reference across the selected periods | assumption | assumed | unknown | not compared |
 | [C-0005](../claims/C-0005.md) | Comparable mean flight paths of the selected muons | assumption | assumed | unknown | not compared |
 | [C-0006](../claims/C-0006.md) | Adequacy of the OPERA oscillator correction for the period contrast | assumption | assumed | unknown | not compared |
+| [C-0007](../claims/C-0007.md) | The fibre delay passes the selected muon timing check and zero fails | computation | computed | known | found in part |
+| [C-0008](../claims/C-0008.md) | The LVD timing endpoints do not bound a January–March shift | computation | computed | known | not compared |
 
 ## 3. What is open
 
@@ -38,5 +41,4 @@ The questions this work has not settled, each with what would close it and what 
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
-| [Q-0004](../questions/Q-0004.md) | Does the 2011 OPERA reconnection predict the change in OPERA-LVD muon times? | proposed | data | Calculate both residuals, compare each with its preselected bound, and quantify sensitivity to LVD reference motion under the protocol. |
+| [Q-0006](../questions/Q-0006.md) | Can a period-matched LVD calibration bound the January–March 2012 reference shift? | proposed | data | Search the cited timing-system sources and accessible calibration or monitoring records for a comparison spanning the selected periods. Record the sources and exact queries. If a record is found, calculate the signed of… |

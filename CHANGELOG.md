@@ -6,6 +6,11 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.2.0 (2026-12-03)
+
+- [for] The fixed OPERA–LVD comparison passes the +74.5 ns fibre prediction and fails zero for the selected periods, overturning the zero-change prediction under the stated assumptions; the LVD endpoints still do not bound a January–March shift (C-0007, C-0008).
+- [neutral] D-0003 adopts a bounded local-delay formulation with C-0004 through C-0006 explicit; it does not extend the conclusion to neutrino propagation or an unconditional OPERA attribution.
+
 ## 0.1.0 (2026-12-03)
 
 

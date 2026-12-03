@@ -1,2 +1,4 @@
 # Inputs that are not committed: where each comes from and how to know it is the same file.
 # path	source	version_or_access_date	bytes	sha256
+data/1109.4897v4.pdf	https://arxiv.org/pdf/1109.4897v4	1109.4897v4	2241679	69a5560d00e22b617838908ff85084a69a37baab69d22d8b11733d9c2ea24137
+data/1206.2488v1.pdf	https://arxiv.org/pdf/1206.2488v1	1206.2488v1	2395575	c2be8740726c6d8a745762baa5fc0b81c24de15c18861a5d03f793781870767d

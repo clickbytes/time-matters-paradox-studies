@@ -5,23 +5,22 @@ This is a research compendium. What the project knows is held in records, one fi
 
 ## What the project proposes
 
-The statement of the hypothesis is not written yet.
+The change in delay in the OPERA GPS-fibre-to-master-clock path caused by the improperly connected fibre is sufficient, within the published measurement uncertainties, to explain the difference between the corrected means of OPERA–LVD cosmic-muon timing in 2011 and January–March 2012.
 
 The full formulation, with what is assumed and what would refute it, is in [`HYPOTHESIS.md`](HYPOTHESIS.md).
 
 ## State
 
-**Version 0.2.0**, in progress, draft: this is not a release. The last released version is 0.1.0, on 2026-12-03.
+**Version 0.2.0**, released 2026-12-03.
 
 ## What is happening now
 
-- Last closed iteration: [I-0002](iterations/I-0002.md) Reproduce the MINOS 2012 timing speed result from published summaries
-  - Question: [Q-0003](questions/Q-0003.md) Do MINOS's published 2012 timing summaries reproduce its reported speed ratio?
-  - Decision: Q-0003 is answered by this model check.
-  - Direction of its changes: neutral
-- Under way: [I-0003](iterations/I-0003.md) Test the OPERA fibre reconnection against two cosmic-muon periods · running · on the branch `version/0.2`
-- Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
-  - Needs: author
+- Last closed iteration: [I-0003](iterations/I-0003.md) Test the OPERA fibre reconnection against two cosmic-muon periods
+  - Question: [Q-0004](questions/Q-0004.md) Does the 2011 OPERA reconnection predict the change in OPERA-LVD muon times?
+  - Decision: Q-0004 is answered by C-0007; the independent-reference question Q-0005 is answered by C-0008.
+  - Direction of its changes: for
+- Recommended next: [Q-0006](questions/Q-0006.md) Can a period-matched LVD calibration bound the January–March 2012 reference shift?
+  - Needs: data
   - To be worked on the branch `version/0.3`
 
 ## What has been overturned
@@ -30,7 +29,7 @@ Nothing has been refuted yet.
 
 ## What stands
 
-4 claims stand: 3 assumed, 1 reproduced.
+6 claims stand: 3 assumed, 1 reproduced, 2 computed.
 
 No claim is derived yet.
 
@@ -38,18 +37,20 @@ No claim is derived yet.
 - [C-0004](claims/C-0004.md) · assumption, assumed · The mean LVD time-reference offset is stable between the 2011 and January–March 2012 muon samples at the precision needed for the contrast.
 - [C-0005](claims/C-0005.md) · assumption, assumed · The mean muon flight time between the two detector timing points is comparable across the selected periods at the precision of the contrast.
 - [C-0006](claims/C-0006.md) · assumption, assumed · The published oscillator correction removes the period-dependent OPERA clock drift to the precision needed for this contrast.
+- [C-0007](claims/C-0007.md) · computation, computed · For 107 shared cosmic muons in 2011 and nine in January–March 2012, the pre-minus-post corrected mean changes by +100 ns.
+- [C-0008](claims/C-0008.md) · computation, computed · The LVD neutrino time-of-flight residuals reported for the end of 2011 and May 2012 differ by +2.2 ns.
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0004 Does the 2011 OPERA reconnection predict the change in OPERA-LVD muon times?<br>T-0002 Test the OPERA fibre reconnection against two cosmic-muon periods |
-| author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
+| data (the project can do these unaided) | Q-0006 Can a period-matched LVD calibration bound the January–March 2012 reference shift? |
 
 ## Recent versions
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.2.0 | 2026-12-03 | [I-0003](iterations/I-0003.md) | Q-0004 Does the 2011 OPERA reconnection predict the change in OPERA-LVD muon times? | Q-0004 is answered by C-0007; the independent-reference question Q-0005 is answered by C-0008. | yes | for | [v0.2.0](https://github.com/clickbytes/time-matters-paradox-studies/tree/v0.2.0) | [notes](https://github.com/clickbytes/time-matters-paradox-studies/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-03 | [I-0002](iterations/I-0002.md) | Q-0003 Do MINOS's published 2012 timing summaries reproduce its reported speed ratio? | Q-0003 is answered by this model check. | no | neutral | [v0.1.0](https://github.com/clickbytes/time-matters-paradox-studies/tree/v0.1.0) | [notes](https://github.com/clickbytes/time-matters-paradox-studies/releases/tag/v0.1.0) |
 
 ## What to read

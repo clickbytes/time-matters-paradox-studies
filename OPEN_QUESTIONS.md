@@ -4,18 +4,15 @@
 
 Generated from the question records in `questions/`: where the thinking forks, what would close each fork, and what it needs.
 
-## Q-0001 · What is the hypothesis, stated so that an observation could refute it?
+## Q-0006 · Can a period-matched LVD calibration bound the January–March 2012 reference shift?
 
-**Status:** proposed · **Needs:** author · [record](questions/Q-0001.md)
+**Status:** proposed · **Needs:** data · [record](questions/Q-0006.md)
 
-**What would close it.** A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by naming that decision in `answered_by`.
-
-## Q-0004 · Does the 2011 OPERA reconnection predict the change in OPERA-LVD muon times?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0004.md)
-
-**What would close it.** Calculate both residuals, compare each with its preselected bound, and quantify sensitivity to LVD reference motion under the protocol.
+**What would close it.** Search the cited timing-system sources and accessible calibration or monitoring records for a comparison spanning the selected periods. Record the sources and exact queries. If a record is found, calculate the signed offset interval using the fixed uncertainty rule and compare it with +37 ns. If none is available, record the search as a missing observation and retain the conditional attribution; absence of a log is not evidence that the reference was stable.
 
 ## Settled
 
+- [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0003
 - [Q-0003](questions/Q-0003.md) · Do MINOS's published 2012 timing summaries reproduce its reported speed ratio? · answered by I-0002, C-0003
+- [Q-0004](questions/Q-0004.md) · Does the 2011 OPERA reconnection predict the change in OPERA-LVD muon times? · answered by C-0007
+- [Q-0005](questions/Q-0005.md) · How tightly can an external reference bound the LVD clock change across the repair? · answered by C-0008

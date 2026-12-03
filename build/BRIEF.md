@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 4: 3 assumed, 1 reproduced |
-| Questions | 2 open or proposed, of 3 |
-| Decisions | 2 in force, 0 superseded |
-| Iterations | 2: 1 running, 1 closed |
-| Sources | 13: 1 abstract, 12 extract |
-| Open tasks | 2, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 2 neutral |
+| Claims | 6: 3 assumed, 1 reproduced, 2 computed |
+| Questions | 1 open or proposed, of 5 |
+| Decisions | 3 in force, 0 superseded |
+| Iterations | 2: 2 closed |
+| Sources | 16: 1 abstract, 15 extract |
+| Open tasks | 0, of which 0 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 1 for, 3 neutral |
 
 ## What has been overturned
 
@@ -26,25 +26,26 @@ Nothing yet.
 - [C-0004](../claims/C-0004.md) · assumption, assumed · The mean LVD time-reference offset is stable between the 2011 and January–March 2012 muon samples at the precision needed for the contrast.
 - [C-0005](../claims/C-0005.md) · assumption, assumed · The mean muon flight time between the two detector timing points is comparable across the selected periods at the precision of the contrast.
 - [C-0006](../claims/C-0006.md) · assumption, assumed · The published oscillator correction removes the period-dependent OPERA clock drift to the precision needed for this contrast.
+- [C-0007](../claims/C-0007.md) · computation, computed · For 107 shared cosmic muons in 2011 and nine in January–March 2012, the pre-minus-post corrected mean changes by +100 ns. The +74.5 ns OPERA fibre prediction passes the fixed residual criterion and the zero prediction fails.
+- [C-0008](../claims/C-0008.md) · computation, computed · The LVD neutrino time-of-flight residuals reported for the end of 2011 and May 2012 differ by +2.2 ns. Under the fixed three-times-sum rule, their comparison limit is 51.3 ns, so both a zero endpoint shift and +37 ns pass. These endpoint checks do not bound a…
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
-| [Q-0004](../questions/Q-0004.md) | Does the 2011 OPERA reconnection predict the change in OPERA-LVD muon times? | proposed | data | Calculate both residuals, compare each with its preselected bound, and quantify sensitivity to LVD reference motion under the protocol. |
+| [Q-0006](../questions/Q-0006.md) | Can a period-matched LVD calibration bound the January–March 2012 reference shift? | proposed | data | Search the cited timing-system sources and accessible calibration or monitoring records for a comparison spanning the selected periods. Record the sources and exact queries. If a record is found, calculate the signed of… |
 
 ## Iterations under way
 
-- [I-0003](../iterations/I-0003.md) · running · Test the OPERA fibre reconnection against two cosmic-muon periods · on Q-0004
+None.
 
 ## What waits for a decision or for someone outside
 
-- [T-0001](../tasks/T-0001.md) · decide · needs author · Write the first formulation of the hypothesis and choose the question of the first iteration
+Nothing.
 
 ## Latest released changes
 
-**0.1.0 (2026-12-03)**
+**0.2.0 (2026-12-03)**
 
-- [neutral] The repository starts from the research boilerplate: records, one validator, generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.
-- [neutral] I-0002 reproduces the published MINOS 2012 speed result from rounded timing summaries; it does not add a physical hypothesis (C-0003).
+- [for] The fixed OPERA–LVD comparison passes the +74.5 ns fibre prediction and fails zero for the selected periods, overturning the zero-change prediction under the stated assumptions; the LVD endpoints still do not bound a January–March shift (C-0007, C-0008).
+- [neutral] D-0003 adopts a bounded local-delay formulation with C-0004 through C-0006 explicit; it does not extend the conclusion to neutrino propagation or an unconditional OPERA attribution.
