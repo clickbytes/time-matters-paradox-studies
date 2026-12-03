@@ -1,4 +1,4 @@
-# Research Boilerplate
+# Time Matters Paradox Studies
 
 This is a research compendium. What the project knows is held in records, one file each: claims with their evidence and status, open questions with what would close them, decisions, sources with how far each was read, and outstanding work. Evidence is append-only; a claim changes status and is never reworded to earn one; a wrong claim stays, marked as refuted. Every statement below the title is either a fixed description of this form or computed from those records.
 
@@ -53,9 +53,10 @@ Each number is produced by a command listed in the [analysis guide](analysis/REA
 python init.py              # once per clone: installs the commit gate and validates
 python build.py --check     # before a commit
 python build.py --test      # before a version
+python build.py --pdf       # build the manuscript and render HTML and PDF with Pandoc and XeLaTeX
 ```
 
-Nothing needs installing: the framework runs on the Python standard library. Anyone, human or agent, who changes anything here reads [`AGENTS.md`](AGENTS.md) first. The reasons for the rules are in [`docs/FRAMEWORK.md`](docs/FRAMEWORK.md).
+The framework runs on the Python standard library. Rendering the manuscript as PDF also requires Pandoc and XeLaTeX. Anyone, human or agent, who changes anything here reads [`AGENTS.md`](AGENTS.md) first. The reasons for the rules are in [`docs/FRAMEWORK.md`](docs/FRAMEWORK.md).
 
 ## Citing and licence
 

@@ -19,4 +19,5 @@
 ## Checks
 
 - [ ] `python build.py --check` and `python build.py --test` pass
+- [ ] If this changes manuscript sources or rendering, `python build.py --pdf` produces a readable PDF with Pandoc and XeLaTeX
 - [ ] no generated file was edited by hand

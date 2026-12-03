@@ -1,5 +1,15 @@
 # Working in this repository
 
+## Issue coordination
+
+GitHub Issues at `https://github.com/clickbytes/time-matters-paradox-studies` coordinate work; [docs/ISSUES.md](docs/ISSUES.md) indexes the initial epics and tasks. Use epics as categories and create a separate task issue for each piece of work, linked to its epic with `Parent: #N`. Apply the `epic`, `task`, `calculation`, `literature`, and `documentation` labels as appropriate. An epic describes scope; it is not evidence that its hypothesis is supported.
+
+The coordinator keeps the relevant issue current with dated progress comments, records methods, inputs, sources, results and decisions in the corresponding repository records, then comments with links to those records. Comments are a coordination log; the records and generated paper are the canonical research history. Never present a hypothesis as a finding. Mark reproduction of a known result as a model check. Include a calculated result in the paper only when its record supports the strength of the conclusion and the calculation can be reproduced.
+
+Every research task issue states its question, proposed model, prediction, inputs, output and a result that would count against the prediction before calculation begins. Link issues to their epic and to any relevant question, claim, source, iteration or analysis record. Do not invent the first hypothesis or select its first iteration: those remain the author's choice in T-0001.
+
+Changes to manuscript sources or the rendering pipeline must pass `python build.py --check`, `python build.py --test`, and `python build.py --pdf`. The generated PDF is a build artifact, never a hand-edited source.
+
 Whoever you are, a person or an agent, read this before changing anything. Why each rule exists is in [docs/FRAMEWORK.md](docs/FRAMEWORK.md); this file is how to work.
 
 ## Start or resume a session
