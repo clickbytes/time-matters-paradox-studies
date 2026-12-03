@@ -10,12 +10,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by naming that decision in `answered_by`.
 
-## Q-0003 · Do MINOS's published 2012 timing summaries reproduce its reported speed ratio?
-
-**Status:** open · **Needs:** data · [record](questions/Q-0003.md)
-
-**What would close it.** Run the predeclared calculation in I-0002. Agreement means the central value and combined uncertainty round to the published `(1.0 +/- 1.1)e-6`; a discrepancy outside the stated rounding or a sign mismatch counts against the prediction and requires checking the source values and formula.
-
 ## Settled
 
-None yet.
+- [Q-0003](questions/Q-0003.md) · Do MINOS's published 2012 timing summaries reproduce its reported speed ratio? · answered by I-0002, C-0003

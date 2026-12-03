@@ -15,6 +15,10 @@ How a reader reproduces each number. Every calculation the records or the manusc
 
 One table row per calculation, with these columns: the claim, the script, its inputs, the command, and what a run verifies.
 
+| Claim | Script | Inputs | Command | What a run verifies |
+|---|---|---|---|---|
+| C-0003 | [`minos_tof_model_check.py`](minos_tof_model_check.py) | S-0004, arXiv:1507.04328v2, Sec. IV, lines 167–170; accessed 2026-12-03 | `python analysis/minos_tof_model_check.py` | Recomputes the fractional speed ratio from the published rounded timing values and scales the reported statistical/systematic timing uncertainty; model check only, no event-data reanalysis. |
+
 
 ## Simulations
 

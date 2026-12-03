@@ -11,12 +11,14 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.1.0**, in progress, draft: this is not a release. No version has been released yet.
+**Version 0.1.0**, released 2026-12-03.
 
 ## What is happening now
 
-- No iteration has been closed yet.
-- Under way: [I-0002](iterations/I-0002.md) Reproduce the MINOS 2012 timing speed result from published summaries · running · on the branch `version/0.1`
+- Last closed iteration: [I-0002](iterations/I-0002.md) Reproduce the MINOS 2012 timing speed result from published summaries
+  - Question: [Q-0003](questions/Q-0003.md) Do MINOS's published 2012 timing summaries reproduce its reported speed ratio?
+  - Decision: Q-0003 is answered by this model check.
+  - Direction of its changes: neutral
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
   - To be worked on the branch `version/0.2`
@@ -27,18 +29,23 @@ Nothing has been refuted yet.
 
 ## What stands
 
-No claim is recorded yet.
+1 claims stand: 1 reproduced.
+
+No claim is derived yet.
+
+- [C-0003](claims/C-0003.md) · computation, reproduced · For the MINOS March-April 2012 measurement, the rounded published time-of-flight summaries give `v/c - 1 = 9.798662392762e-7` and a combined timing uncertainty of `1.062306618295e-6`, rounding to the published `(1.0 +/- 1.1)e-6`.
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0003 Do MINOS's published 2012 timing summaries reproduce its reported speed ratio? |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
 ## Recent versions
 
-No version has been released yet.
+| Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.1.0 | 2026-12-03 | [I-0002](iterations/I-0002.md) | Q-0003 Do MINOS's published 2012 timing summaries reproduce its reported speed ratio? | Q-0003 is answered by this model check. | no | neutral | [v0.1.0](https://github.com/clickbytes/time-matters-paradox-studies/tree/v0.1.0) | [notes](https://github.com/clickbytes/time-matters-paradox-studies/releases/tag/v0.1.0) |
 
 ## What to read
 
