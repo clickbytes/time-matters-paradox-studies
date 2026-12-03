@@ -7,3 +7,6 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | Id | Claim | Type | Status | Novelty | Against its source |
 | --- | --- | --- | --- | --- | --- |
 | [C-0003](../claims/C-0003.md) | MINOS timing summaries reproduce the published fractional speed result | computation | reproduced | known | found in part |
+| [C-0004](../claims/C-0004.md) | Stability of the LVD timing reference across the selected periods | assumption | assumed | unknown | not compared |
+| [C-0005](../claims/C-0005.md) | Comparable mean flight paths of the selected muons | assumption | assumed | unknown | not compared |
+| [C-0006](../claims/C-0006.md) | Adequacy of the OPERA oscillator correction for the period contrast | assumption | assumed | unknown | not compared |

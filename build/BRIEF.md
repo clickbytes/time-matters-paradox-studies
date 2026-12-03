@@ -8,12 +8,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 1: 1 reproduced |
-| Questions | 1 open or proposed, of 2 |
+| Claims | 4: 3 assumed, 1 reproduced |
+| Questions | 2 open or proposed, of 3 |
 | Decisions | 2 in force, 0 superseded |
 | Iterations | 1: 1 closed |
-| Sources | 12: 1 abstract, 11 extract |
-| Open tasks | 1, of which 1 wait for a decision or for someone outside |
+| Sources | 13: 1 abstract, 12 extract |
+| Open tasks | 2, of which 1 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 2 neutral |
 
 ## What has been overturned
@@ -23,12 +23,16 @@ Nothing yet.
 ## What stands
 
 - [C-0003](../claims/C-0003.md) · computation, reproduced · For the MINOS March-April 2012 measurement, the rounded published time-of-flight summaries give `v/c - 1 = 9.798662392762e-7` and a combined timing uncertainty of `1.062306618295e-6`, rounding to the published `(1.0 +/- 1.1)e-6`.
+- [C-0004](../claims/C-0004.md) · assumption, assumed · The mean LVD time-reference offset is stable between the 2011 and January–March 2012 muon samples at the precision needed for the contrast.
+- [C-0005](../claims/C-0005.md) · assumption, assumed · The mean muon flight time between the two detector timing points is comparable across the selected periods at the precision of the contrast.
+- [C-0006](../claims/C-0006.md) · assumption, assumed · The published oscillator correction removes the period-dependent OPERA clock drift to the precision needed for this contrast.
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
+| [Q-0004](../questions/Q-0004.md) | Does the 2011 OPERA reconnection predict the change in OPERA-LVD muon times? | proposed | data | Calculate both residuals, compare each with its preselected bound, and quantify sensitivity to LVD reference motion under the protocol. |
 
 ## Iterations under way
 

@@ -29,16 +29,20 @@ Nothing has been refuted yet.
 
 ## What stands
 
-1 claims stand: 1 reproduced.
+4 claims stand: 3 assumed, 1 reproduced.
 
 No claim is derived yet.
 
 - [C-0003](claims/C-0003.md) · computation, reproduced · For the MINOS March-April 2012 measurement, the rounded published time-of-flight summaries give `v/c - 1 = 9.798662392762e-7` and a combined timing uncertainty of `1.062306618295e-6`, rounding to the published `(1.0 +/- 1.1)e-6`.
+- [C-0004](claims/C-0004.md) · assumption, assumed · The mean LVD time-reference offset is stable between the 2011 and January–March 2012 muon samples at the precision needed for the contrast.
+- [C-0005](claims/C-0005.md) · assumption, assumed · The mean muon flight time between the two detector timing points is comparable across the selected periods at the precision of the contrast.
+- [C-0006](claims/C-0006.md) · assumption, assumed · The published oscillator correction removes the period-dependent OPERA clock drift to the precision needed for this contrast.
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
+| data (the project can do these unaided) | Q-0004 Does the 2011 OPERA reconnection predict the change in OPERA-LVD muon times?<br>T-0002 Test the OPERA fibre reconnection against two cosmic-muon periods |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
 ## Recent versions
