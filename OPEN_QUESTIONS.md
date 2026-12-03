@@ -10,6 +10,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by naming that decision in `answered_by`.
 
+## Q-0004 · Does the 2011 OPERA reconnection predict the change in OPERA-LVD muon times?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0004.md)
+
+**What would close it.** Calculate both residuals, compare each with its preselected bound, and quantify sensitivity to LVD reference motion under the protocol.
+
 ## Settled
 
 - [Q-0003](questions/Q-0003.md) · Do MINOS's published 2012 timing summaries reproduce its reported speed ratio? · answered by I-0002, C-0003
