@@ -137,17 +137,36 @@ def claim(root, old=None, new=None):
 # Checks that warn and fail nothing: the case requires the warning, and a zero exit.
 WARNINGS = ["branch", "readme"]
 
-def in_progress(root):
+def regenerate_views(root):
+    """Keep generated files in step when a fixture changes the release state."""
+    r = subprocess.run([sys.executable, os.path.join(root, "build.py")], cwd=root,
+                       capture_output=True, text=True)
+    if r.returncode:
+        raise AssertionError(r.stdout + r.stderr)
+
+
+def project_version(root):
+    m = re.search(r'^version\s*=\s*["\']([^"\']+)["\']', read(root, "pyproject.toml"), re.M)
+    assert m, "pyproject.toml has no project version"
+    return m.group(1)
+
+
+def in_progress(root, regenerate=True):
     """Put the copy in the state 'version in progress', whatever state the repository is in."""
     write(root, "CHANGELOG.md", re.sub(r"^## \d+\.\d+\.\d+ \(\d{4}-\d{2}-\d{2}\)\n", "", read(root, "CHANGELOG.md"), flags=re.M))
     write(root, "CITATION.cff", re.sub(r"^date-released:.*\n?", "", read(root, "CITATION.cff"), flags=re.M))
+    if regenerate:
+        regenerate_views(root)
 
 
 def released(root):
     """Put the copy in the state 'released'."""
-    in_progress(root)
-    write(root, "CHANGELOG.md", read(root, "CHANGELOG.md").replace("## Unreleased\n", "## Unreleased\n\n## 0.1.0 (2026-12-03)\n", 1))
+    in_progress(root, regenerate=False)
+    version = project_version(root)
+    write(root, "CHANGELOG.md", read(root, "CHANGELOG.md").replace(
+        "## Unreleased\n", "## Unreleased\n\n## %s (2026-12-03)\n" % version, 1))
     write(root, "CITATION.cff", read(root, "CITATION.cff").rstrip("\n") + '\ndate-released: "2026-12-03"\n')
+    regenerate_views(root)
 
 
 # check name -> (function that breaks a copy, file the message must name)
@@ -179,7 +198,8 @@ MORE = [
     ("branch", released, "pyproject.toml", {"RESEARCH_BRANCH": "version/zero"}),
     ("version", lambda r: (in_progress(r), write(r, "CITATION.cff", read(r, "CITATION.cff") + 'date-released: "2026-12-03"\n')),
      "CITATION.cff"),
-    ("version", lambda r: (in_progress(r), sub(r, "CHANGELOG.md", "## Unreleased\n", "## Unreleased\n\n## 0.1.0 (2026-12-03)\n")),
+    ("version", lambda r: (in_progress(r), sub(r, "CHANGELOG.md", "## Unreleased\n",
+                                                "## Unreleased\n\n## %s (2026-12-03)\n" % project_version(r))),
      "CITATION.cff"),
     ("fields", lambda r: add(r, "iterations/I-9001.md", ITERATION.replace("version: 0.1", "version: one"), "I-9001"),
      "iterations/I-9001.md"),

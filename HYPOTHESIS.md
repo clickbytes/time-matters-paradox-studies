@@ -1,29 +1,21 @@
-# Time Matters Paradox Studies: the hypothesis
+# Working hypothesis
 
-**Version:** 0.1.0
-
-**Status:** a research programme, not a confirmed theory. Unpublished and not peer reviewed.
-
-This file holds the current formulation and nothing else: no number that a record holds, no history. A change to the statement below is a decision (`decisions/`) with `formulation: changed`; the version that introduced it shows it in [VERSIONS.md](VERSIONS.md). A new result that leaves the statement unchanged is recorded without that field.
+**Version:** 0.2.0
 
 ## Statement
 
-*Not yet written.* State what is proposed in a few sentences that an observation, a computation or a proof could count against. Q-0001 asks for it and T-0001 is the task.
+The change in delay in the OPERA GPS-fibre-to-master-clock path caused by the improperly connected fibre is sufficient, within the published measurement uncertainties, to explain the difference between the corrected means of OPERA–LVD cosmic-muon timing in 2011 and January–March 2012.
 
-## What is assumed
+## Assumptions
 
-Each assumption is a claim of type `assumption` with status `assumed`, kept apart from what is derived or computed. List their identifiers here once they exist.
+- [C-0004](claims/C-0004.md): the mean LVD time-reference offset is stable between the selected periods at the precision needed for the contrast.
+- [C-0005](claims/C-0005.md): the selected muon samples have comparable mean flight paths.
+- [C-0006](claims/C-0006.md): the published OPERA oscillator-drift correction is adequate for the period contrast.
 
-## What would refute it
+These are assumptions, not findings. The available endpoint timing checks do not bound an LVD shift specific to January–March 2012 ([C-0008](claims/C-0008.md)); attribution to OPERA therefore remains conditional.
 
-The observations that would end the hypothesis, as distinct from the ones that would end a single claim. Written before the results they concern, dated, and never reworded after a result without a decision saying so.
+## Falsifier and scope
 
-## What is meant by the words
+For `H`, the 2011 OPERA fibre delay before reconnection minus its value after reconnection; and `D`, the 2011 mean minus the January–March 2012 mean of `t_LVD − t*_OPERA`, the fixed compatibility criterion counts the sufficiency claim against if `|D − H| > 65.4 ns`, provided C-0004 through C-0006 hold. The result currently recorded in [C-0007](claims/C-0007.md) is within that limit. If one of the assumptions fails, the attribution remains unresolved rather than passing or failing this conditional hypothesis.
 
-Each term is defined once, where it is introduced. When a word has several meanings that the evidence can reach separately, name them here and make every claim say which one it reaches.
-
-## What remains
-
-The queue of the programme: the open questions in the order they should be taken, each with the first step that would decide it. The full list is generated in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md); this section holds only the order and the reason for it.
-
-1. Q-0001: the first formulation.
+The statement concerns only this OPERA timing path and these two cosmic-muon periods. It makes no claim about neutrino propagation. The mechanism is known in the literature; this project's result is a retrospective model check, not an independent replication or a claim of novelty. [D-0003](decisions/D-0003.md) adopts this formulation.
