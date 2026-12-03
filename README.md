@@ -43,6 +43,7 @@ No claim is derived yet.
 
 | Needs | Open |
 | --- | --- |
+| data (the project can do these unaided) | T-0003 Compare the LVD standalone timing anchors against the 37 ns threshold |
 | access | Q-0005 How tightly can an external reference bound the LVD clock change across the repair? |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
