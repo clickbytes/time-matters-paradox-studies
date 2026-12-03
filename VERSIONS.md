@@ -9,4 +9,4 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 | 0.2.0 | 2026-12-03 | [I-0003](iterations/I-0003.md) | Q-0004 Does the 2011 OPERA reconnection predict the change in OPERA-LVD muon times? | Q-0004 is answered by C-0007; the independent-reference question Q-0005 is answered by C-0008. | yes | for | [v0.2.0](https://github.com/clickbytes/time-matters-paradox-studies/tree/v0.2.0) | [notes](https://github.com/clickbytes/time-matters-paradox-studies/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-03 | [I-0002](iterations/I-0002.md) | Q-0003 Do MINOS's published 2012 timing summaries reproduce its reported speed ratio? | Q-0003 is answered by this model check. | no | neutral | [v0.1.0](https://github.com/clickbytes/time-matters-paradox-studies/tree/v0.1.0) | [notes](https://github.com/clickbytes/time-matters-paradox-studies/releases/tag/v0.1.0) |
 
-No version is in progress.
+In progress: version 0.3.0, on the branch `version/0.3`; not released.

@@ -11,7 +11,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.2.0**, released 2026-12-03.
+**Version 0.3.0**, in progress, draft: this is not a release. The last released version is 0.2.0, on 2026-12-03.
 
 ## What is happening now
 
@@ -19,9 +19,8 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0004](questions/Q-0004.md) Does the 2011 OPERA reconnection predict the change in OPERA-LVD muon times?
   - Decision: Q-0004 is answered by C-0007; the independent-reference question Q-0005 is answered by C-0008.
   - Direction of its changes: for
-- Recommended next: [Q-0006](questions/Q-0006.md) Can a period-matched LVD calibration bound the January–March 2012 reference shift?
-  - Needs: data
-  - To be worked on the branch `version/0.3`
+- Under way: [I-0004](iterations/I-0004.md) Can a period-matched LVD calibration bound the January–March 2012 reference shift? · running · on the branch `version/0.3`
+- No question is open to be taken next.
 
 ## What has been overturned
 
@@ -44,7 +43,7 @@ No claim is derived yet.
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0006 Can a period-matched LVD calibration bound the January–March 2012 reference shift? |
+| data (the project can do these unaided) | Q-0006 Can a period-matched LVD calibration bound the January–March 2012 reference shift?<br>T-0004 Search public LVD clock calibration records<br>T-0005 Assess period coverage and the signed LVD offset<br>T-0006 Complete the abstract and local-delay hypothesis section |
 
 ## Recent versions
 

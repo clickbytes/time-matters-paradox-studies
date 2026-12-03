@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.2.0** · a research programme, not peer reviewed
+**Version 0.3.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,9 +11,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 6: 3 assumed, 1 reproduced, 2 computed |
 | Questions | 1 open or proposed, of 5 |
 | Decisions | 3 in force, 0 superseded |
-| Iterations | 2: 2 closed |
+| Iterations | 3: 1 running, 2 closed |
 | Sources | 16: 1 abstract, 15 extract |
-| Open tasks | 0, of which 0 wait for a decision or for someone outside |
+| Open tasks | 3, of which 0 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 1 for, 3 neutral |
 
 ## What has been overturned
@@ -37,7 +37,7 @@ Nothing yet.
 
 ## Iterations under way
 
-None.
+- [I-0004](../iterations/I-0004.md) · running · Can a period-matched LVD calibration bound the January–March 2012 reference shift? · on Q-0006
 
 ## What waits for a decision or for someone outside
 

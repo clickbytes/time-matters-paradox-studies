@@ -10,7 +10,9 @@ Nothing.
 
 ## Work the project can do unaided
 
-Nothing.
+- [T-0004](tasks/T-0004.md) · Search public LVD clock calibration records · needs data · raised in 0.3.0
+- [T-0005](tasks/T-0005.md) · Assess period coverage and the signed LVD offset · needs data · raised in 0.3.0
+- [T-0006](tasks/T-0006.md) · Complete the abstract and local-delay hypothesis section · needs data · raised in 0.3.0
 
 ## Work that needs someone or something outside
 
