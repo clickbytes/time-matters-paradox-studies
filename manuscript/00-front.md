@@ -1,6 +1,6 @@
-# Research Boilerplate
+# Time Matters Paradox Studies
 
-AUTHOR NAME
+Paweł Potępa
 
 <!-- version -->
 

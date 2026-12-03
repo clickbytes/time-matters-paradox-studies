@@ -3,6 +3,7 @@
 
     python build.py            validate, then write every generated file
     python build.py --check    validate, and compare the generated files with the sources; writes nothing
+    python build.py --pdf      build the manuscript, then render HTML and PDF with Pandoc and XeLaTeX
     python build.py --test     run every test suite, each as its own process; stops at the first that fails
 
 Order matters: validate before building, because a build from invalid sources
@@ -40,6 +41,9 @@ def main(argv):
                 return code
         print("\nevery suite passed")
         return 0
+    if argv == ["--pdf"]:
+        code = main([])
+        return code if code else run("Pandoc and XeLaTeX manuscript", ["tools/render.py", "build/paper.md"])
     if argv:
         print(__doc__)
         return 1

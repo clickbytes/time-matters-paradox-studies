@@ -40,8 +40,7 @@ jobs:
       - name: Every test suite
         run: python build.py --test
 
-  # Typesetting is not part of the validated build. This job prints the paper and a hello-world page
-  # with Pandoc and the browser of the runner, stamped as a draft with the commit; it fails nothing but itself.
+  # Typeset the manuscript with Pandoc and XeLaTeX. The PDF is a draft artifact stamped with its commit.
   docs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -52,20 +51,18 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Pandoc
-        run: sudo apt-get update && sudo apt-get install -y pandoc
+      - name: Pandoc and XeLaTeX
+        run: sudo apt-get update && sudo apt-get install -y pandoc texlive-xetex
 
-      - name: Hello world, then the paper
+      - name: Render the manuscript to HTML and PDF
         run: |
-          python tools/render.py --hello
           python tools/render.py build/paper.md
 
       - name: Keep the printed draft, the paper and the brief
         uses: actions/upload-artifact@v4
         with:
-          name: draft
+          name: draft-manuscript
           path: |
-            build/hello.pdf
             build/paper.pdf
             build/paper.html
             build/paper.md

@@ -1,0 +1,26 @@
+name: Epic
+description: A research or infrastructure work category
+title: "Epic: "
+labels: [epic]
+body:
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: State the scope supported by the project plan or author decision.
+    validations:
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Linked tasks
+      description: Add task issues with GitHub references such as #12.
+    validations:
+      required: false
+  - type: textarea
+    id: records
+    attributes:
+      label: Canonical repository records
+      description: Link questions, claims, sources, iterations, analyses, or documents as they are created.
+    validations:
+      required: false

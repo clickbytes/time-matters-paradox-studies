@@ -1,0 +1,45 @@
+name: Research task
+description: A bounded task linked to an epic
+title: "Task: "
+labels: [task]
+body:
+  - type: input
+    id: parent
+    attributes:
+      label: Parent epic
+      description: GitHub issue reference, for example #12.
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+    validations:
+      required: true
+  - type: textarea
+    id: model
+    attributes:
+      label: Model and prediction
+      description: State the proposed model and prediction before calculating.
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: Inputs and method
+      description: Identify expected inputs, sources, and the method or script.
+    validations:
+      required: true
+  - type: textarea
+    id: falsifier
+    attributes:
+      label: Result that would count against the prediction
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Expected output and repository records
+      description: Name the expected output and the canonical records to update.
+    validations:
+      required: true

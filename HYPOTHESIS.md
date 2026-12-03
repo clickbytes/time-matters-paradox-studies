@@ -1,4 +1,4 @@
-# Research Boilerplate: the hypothesis
+# Time Matters Paradox Studies: the hypothesis
 
 **Version:** 0.1.0
 

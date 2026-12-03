@@ -101,7 +101,7 @@ The generated files are committed, so that a reader on the web and an agent on a
 
 ## 7. What the boilerplate leaves out, on purpose
 
-- **Typesetting as part of the validated build.** `build/paper.md` is the output. `tools/render.py` prints it to HTML and PDF with Pandoc (when present) and a headless browser, stamped as a draft with the commit; `python tools/render.py --hello` proves the toolchain on one page, and the `docs` job of `ci.yml` runs it on a runner. A project that needs LaTeX-grade formulas adds that as its own step. Bibliography rendering, several documents from one set of records and numbers taken into prose from the records are not done.
+- **Typesetting is an explicit build step.** `build/paper.md` is generated from manuscript sources and research records. `python build.py --pdf` renders it to HTML and PDF with Pandoc and XeLaTeX; formulas use LaTeX math. The `docs` job of `ci.yml` runs the renderer and keeps the draft artifacts. Bibliography rendering, several documents from one set of records and numbers taken into prose from the records are not done.
 - **Subject-specific kinds, grades and scales** (clue grades, evidentiary levels, the four meanings of *new*). They are the content of a project, defined by its decisions.
 - **A register of evidence gaps** (RA `EVIDENCE_GAPS.md`). The obligations that stand in its place are in AGENTS.md; a project that accumulates a negative record large enough to count makes it a kind.
 - **A second, blind grading** (RA `tools/grader.py`) and **a popular summary written by a model** (RA `tldr`). Both are worth having once there is something to grade or summarise.
