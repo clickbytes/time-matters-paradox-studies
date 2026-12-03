@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 0: none |
-| Questions | 2 open or proposed, of 2 |
+| Claims | 1: 1 reproduced |
+| Questions | 1 open or proposed, of 2 |
 | Decisions | 2 in force, 0 superseded |
-| Iterations | 1: 1 running |
+| Iterations | 1: 1 closed |
 | Sources | 12: 1 abstract, 11 extract |
 | Open tasks | 1, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 1 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 2 neutral |
 
 ## What has been overturned
 
@@ -22,18 +22,17 @@ Nothing yet.
 
 ## What stands
 
-Nothing yet.
+- [C-0003](../claims/C-0003.md) · computation, reproduced · For the MINOS March-April 2012 measurement, the rounded published time-of-flight summaries give `v/c - 1 = 9.798662392762e-7` and a combined timing uncertainty of `1.062306618295e-6`, rounding to the published `(1.0 +/- 1.1)e-6`.
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
-| [Q-0003](../questions/Q-0003.md) | Do MINOS's published 2012 timing summaries reproduce its reported speed ratio? | open | data | Run the predeclared calculation in I-0002. Agreement means the central value and combined uncertainty round to the published `(1.0 +/- 1.1)e-6`; a discrepancy outside the stated rounding or a sign mismatch counts agains… |
 
 ## Iterations under way
 
-- [I-0002](../iterations/I-0002.md) · running · Reproduce the MINOS 2012 timing speed result from published summaries · on Q-0003
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -41,4 +40,7 @@ Nothing yet.
 
 ## Latest released changes
 
-Nothing released yet.
+**0.1.0 (2026-12-03)**
+
+- [neutral] The repository starts from the research boilerplate: records, one validator, generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.
+- [neutral] I-0002 reproduces the published MINOS 2012 speed result from rounded timing summaries; it does not add a physical hypothesis (C-0003).

@@ -6,4 +6,4 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 
 | Id | Claim | Type | Status | Novelty | Against its source |
 | --- | --- | --- | --- | --- | --- |
-| | No claim is recorded yet. | | | | |
+| [C-0003](../claims/C-0003.md) | MINOS timing summaries reproduce the published fractional speed result | computation | reproduced | known | found in part |

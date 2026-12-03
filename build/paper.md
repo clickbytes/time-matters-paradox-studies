@@ -27,7 +27,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 
 | Id | Claim | Type | Status | Novelty | Against its source |
 | --- | --- | --- | --- | --- | --- |
-| | No claim is recorded yet. | | | | |
+| [C-0003](../claims/C-0003.md) | MINOS timing summaries reproduce the published fractional speed result | computation | reproduced | known | found in part |
 
 ## 3. What is open
 
@@ -36,4 +36,3 @@ The questions this work has not settled, each with what would close it and what 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
-| [Q-0003](../questions/Q-0003.md) | Do MINOS's published 2012 timing summaries reproduce its reported speed ratio? | open | data | Run the predeclared calculation in I-0002. Agreement means the central value and combined uncertainty round to the published `(1.0 +/- 1.1)e-6`; a discrepancy outside the stated rounding or a sign mismatch counts agains… |
