@@ -8,4 +8,4 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0.1.0 | 2026-12-03 | [I-0002](iterations/I-0002.md) | Q-0003 Do MINOS's published 2012 timing summaries reproduce its reported speed ratio? | Q-0003 is answered by this model check. | no | neutral | [v0.1.0](https://github.com/clickbytes/time-matters-paradox-studies/tree/v0.1.0) | [notes](https://github.com/clickbytes/time-matters-paradox-studies/releases/tag/v0.1.0) |
 
-No version is in progress.
+In progress: version 0.2.0, on the branch `version/0.2`; not released.
