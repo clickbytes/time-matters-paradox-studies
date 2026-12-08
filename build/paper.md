@@ -4,15 +4,19 @@
 
 Paweł Potępa
 
-**Version 0.2.0** · a research programme, not peer reviewed
+**Version 0.3.0** · a research programme, not peer reviewed
 
 ## Abstract
 
-*Not yet written.* State the question, what the records support and what they do not. An abstract says the results that run against the hypothesis in the same paragraph as those that run for it.
+Can the delay from an improperly connected optical fibre in OPERA's timing system account for the change in the relative arrival times of cosmic muons recorded by OPERA and the Large Volume Detector (LVD)? Reconnecting the fibre in December 2011 reduced the measured delay by 74.5 ns. Before repair, the extra delay made OPERA assign earlier event times, predicting a larger LVD-minus-OPERA time difference. The corrected mean for 107 shared muons in 2011 exceeded the mean for nine in January–March 2012 by 100 ns. The fibre prediction passes the prespecified residual criterion and the zero-change prediction fails (C-0007). The nine events after repair limit the precision of the comparison. Attribution to OPERA assumes a stable LVD time reference, comparable mean muon flight times and an adequate correction for OPERA oscillator drift (C-0004 through C-0006). The public calibrations examined did not bound the difference in mean LVD clock offset between these muon samples. The fibre explanation therefore remains conditional (C-0008, I-0004).
 
 ## 1. The hypothesis
 
-*Not yet written.* The formulation is kept in `HYPOTHESIS.md`; this section argues for it. Prose here explains and connects. It never adds a claim: a claim is a record, and the tables below are rendered from the records.
+The hypothesis adopted in D-0003 is that the change in delay between OPERA's GPS reference and its master clock suffices to explain the observed change in relative muon timing. A cosmic muon that crosses both detectors supplies a timestamp at each. Subtracting the corrected OPERA time from the LVD time cancels the unknown arrival time at the first detector while retaining the flight time between detectors and their relative clock offset. A change confined to neutrino propagation from CERN predicts zero change for these cosmic muons.
+
+The sign follows from the way OPERA assigned event times. When the fibre delivered the timing signal late, OPERA assigned an earlier time to the same event. Its timestamp therefore contributed a positive shift to the LVD-minus-OPERA difference before repair. The hardware measurements predict a pre-minus-post shift of +74.5 ns. The observed +100 ns leaves a residual of +25.5 ns, within the 65.4 ns limit obtained by taking three times the sum of the quoted uncertainties. The zero prediction leaves the full +100 ns residual, outside its 63 ns limit. The uncertainty on the post-repair mean was 16 ns for nine muons, compared with 5 ns for 107 muons in 2011. Both samples contribute to the collaboration's broader published comparison, so the two comparisons share events (C-0007, I-0003).
+
+Three assumptions connect that arithmetic to the fibre. The mean LVD clock offset must be stable across the two samples (C-0004). The selected muons must have comparable mean flight times between the detector timing points (C-0005). The published oscillator correction must remove period-dependent drift in OPERA to the precision of the test (C-0006). Under these assumptions, an absolute fibre-model residual above 65.4 ns would count against the hypothesis (D-0003). A change in the common LVD offset could also contribute to the observed shift. If the mean LVD offset in 2011 exceeded the post-repair mean by +37 to +163 ns, inclusive, subtracting that shift would bring the muon contrast within 63 ns of zero. The end-of-2011 check covers only part of the first sample period, and the May 2012 check followed the second. The public records examined leave the entire range of such shifts open (C-0008, I-0004).
 
 ### 1.1 Decisions in force
 
@@ -41,4 +45,4 @@ The questions this work has not settled, each with what would close it and what 
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0006](../questions/Q-0006.md) | Can a period-matched LVD calibration bound the January–March 2012 reference shift? | proposed | data | Search the cited timing-system sources and accessible calibration or monitoring records for a comparison spanning the selected periods. Record the sources and exact queries. If a record is found, calculate the signed of… |
+| | No question is open. | | | |

@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.2.0** · a research programme, not peer reviewed
+**Version 0.3.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
 | Claims | 6: 3 assumed, 1 reproduced, 2 computed |
-| Questions | 1 open or proposed, of 5 |
+| Questions | 0 open or proposed, of 5 |
 | Decisions | 3 in force, 0 superseded |
-| Iterations | 2: 2 closed |
-| Sources | 16: 1 abstract, 15 extract |
-| Open tasks | 0, of which 0 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 1 for, 3 neutral |
+| Iterations | 3: 3 closed |
+| Sources | 17: 1 abstract, 16 extract |
+| Open tasks | 2, of which 1 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 1 for, 4 neutral |
 
 ## What has been overturned
 
@@ -33,7 +33,7 @@ Nothing yet.
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0006](../questions/Q-0006.md) | Can a period-matched LVD calibration bound the January–March 2012 reference shift? | proposed | data | Search the cited timing-system sources and accessible calibration or monitoring records for a comparison spanning the selected periods. Record the sources and exact queries. If a record is found, calculate the signed of… |
+| | No question is open. | | | |
 
 ## Iterations under way
 
@@ -41,11 +41,10 @@ None.
 
 ## What waits for a decision or for someone outside
 
-Nothing.
+- [T-0008](../tasks/T-0008.md) · decide · needs author · Decide whether to request the legacy LVD clock calibration
 
 ## Latest released changes
 
-**0.2.0 (2026-12-03)**
+**0.3.0 (2026-12-03)**
 
-- [for] The fixed OPERA–LVD comparison passes the +74.5 ns fibre prediction and fails zero for the selected periods, overturning the zero-change prediction under the stated assumptions; the LVD endpoints still do not bound a January–March shift (C-0007, C-0008).
-- [neutral] D-0003 adopts a bounded local-delay formulation with C-0004 through C-0006 explicit; it does not extend the conclusion to neutrino propagation or an unconditional OPERA attribution.
+- [neutral] I-0004 finds no independent calibration in the public records examined that bounds the common LVD offset across both muon samples. Q-0006 closes for this search. The abstract and hypothesis explain why the +100 ns contrast favors the fibre prediction only under C-0004 through C-0006.

@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.3.0 (2026-12-03)
+
+- [neutral] I-0004 finds no independent calibration in the public records examined that bounds the common LVD offset across both muon samples. Q-0006 closes for this search. The abstract and hypothesis explain why the +100 ns contrast favors the fibre prediction only under C-0004 through C-0006.
+
 ## 0.2.0 (2026-12-03)
 
 - [for] The fixed OPERA–LVD comparison passes the +74.5 ns fibre prediction and fails zero for the selected periods, overturning the zero-change prediction under the stated assumptions; the LVD endpoints still do not bound a January–March shift (C-0007, C-0008).
