@@ -66,6 +66,18 @@ No claim is derived yet.
 | [`VERSIONS.md`](VERSIONS.md) | every released version, with its iteration and decision |
 | [`CHANGELOG.md`](CHANGELOG.md) | what changed by version, and which way each change cut |
 
+<!-- related:start · generated from the relations registry of clickbytes/clickbytes; do not edit -->
+## Related projects
+
+Projects of the same lab that this one continues, uses or is used by. The list is generated from [`relations.toml`](https://github.com/clickbytes/clickbytes/blob/main/relations.toml); the terms are in the [glossary](https://github.com/clickbytes/clickbytes/blob/main/GLOSSARY.md).
+
+| Project | Relation | What it means here |
+|---|---|---|
+| [HRCM (time-matters)](https://github.com/clickbytes/time-matters) | applies | Checks timing paradoxes (OPERA against LVD, MINOS) with the relational model of time. |
+| none declared | | |
+
+<!-- related:end -->
+
 ## Reproducing the numbers
 
 Each number is produced by a command listed in the [analysis guide](analysis/README.md). `python research.py context ID` prints one record and what it rests on; `python research.py check ID` runs the tests a claim names as its evidence.
