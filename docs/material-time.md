@@ -64,3 +64,23 @@ Source: [R13–R21 extended readout](https://github.com/clickbytes/SPECIAL-THEOR
 - Status: retrospective educational audit, literature and prospective synthetic design only. No accepted violation of special relativity, no biological ageing exemption and no cosmological correction established.
 
 **Local disposition:** Use the fixed-momentum composite-clock derivation and separate path proper time from nonuniversal state evolution; no speed-sensing electron premise.
+
+
+## MT-2026-12-18-R4 — scoped work packet
+
+[Evidence matrix]( https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/2e22201cda49f7c61fa33dc80ef1825b8472cb8b/docs/material-time/evidence-matrix.csv ) · [eligibility and dictionary](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/2e22201cda49f7c61fa33dc80ef1825b8472cb8b/docs/material-time/evidence-matrix.md) · [draft acquisition protocol](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/2e22201cda49f7c61fa33dc80ef1825b8472cb8b/docs/material-time/two-speed-acquisition-r23-r27.md). Immutable evidence revision `2e22201cda49f7c61fa33dc80ef1825b8472cb8b`. The matrix contains 28 row-level observations in 18 lineage groups; no complete calibrated matched two-channel/two-speed design was identified. Structural validator passed locally; full project CI and independent evidence validation are not established. Only five Objectivity-family repositories may receive changes. All other labs are read-only sources. No accepted claim, paper or release change.
+### R26 — anomaly adjudication (#36)
+
+**Question:** Which timing anomalies can actually test the same-process kinematic lifetime law, after tracing detector and physical nuisance effects?
+
+**Prediction:** Corrected independent measurements matching preparation and velocity should be consistent with SR within predeclared uncertainty; a residual must recur in independently calibrated observations. A propagation-time error or modulation is not a mean-lifetime violation.
+
+| Case | Required first audit | Gate |
+| --- | --- | --- |
+| OPERA | timing calibration and correction timeline, independent timing experiments | propulsion/propagation timing only |
+| Mössbauer rotors | full spectra, alignment, broadening, nuclear lighthouse and rotation | distinguish shift and instrument model |
+| GSI | modulation model, run lineage, mean rates, independent replication | modulation ≠ average hazard |
+| NA62 | thesis fit-window stability, efficiency, selection model and collaboration result | no promotion from selected fit |
+| LHCb | 400/401 distinct schema, raw/inferred quantities, PV/SV, prompt/background and selection | educational samples insufficient |
+
+Output: original estimate/uncertainty, source reading level, corrections, independent group, target observable, competing explanations and disposition (replicated residual / instrument or model issue / known local physics / unresolved). R3 synthetic selection controls illustrate bias only. No verdict change unless native records, version workflow, independent evidence and checks support it. This is a draft handoff to the next valid iteration, not a released record.
